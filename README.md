@@ -24,21 +24,29 @@ Goal: reproducible, maintainable, script-first workflows.
 
 ## Repositories
 
-### 🛰️ Pi-hole Maintenance PRO  
-https://github.com/TimInTech/pihole-maintenance-pro  
+### 🎙️ Blitztext Linux
+https://github.com/TimInTech/blitztext-linux
+Standalone Linux port of Blitztext for speech-to-text workflows: local Whisper transcription, AI-assisted rewriting, global hotkeys, tray usage, and clipboard/auto-paste integration.
+
+### 🛰️ Pi-hole Maintenance PRO
+https://github.com/TimInTech/pihole-maintenance-pro
 Automated Pi-hole maintenance: health checks, upgrades, gravity rebuilds, port-53 tests, JSON status output.
 
-### 🔒 Pi-hole + Unbound + Pi.Alert Setup  
-https://github.com/TimInTech/Pi-hole-Unbound-PiAlert-Setup  
+### 🔒 Pi-hole + Unbound + Pi.Alert Setup
+https://github.com/TimInTech/Pi-hole-Unbound-PiAlert-Setup
 Curated DNS stack with recursive resolution and LAN monitoring.
 
-### 🛠️ Proxmox Manager  
-https://github.com/TimInTech/proxmox-manager  
+### 🛠️ Proxmox Manager
+https://github.com/TimInTech/proxmox-manager
 Small Bash utilities for CT/VM lifecycle, snapshots, and SPICE access.
 
-### 🎮 Minecraft on Proxmox  
-https://github.com/TimInTech/minecraft-server-Proxmox  
+### 🎮 Minecraft on Proxmox
+https://github.com/TimInTech/minecraft-server-Proxmox
 Reproducible setup paths for Java and Bedrock servers on Proxmox.
+
+### 📋 Sysadmin Cheatsheet
+https://github.com/TimInTech/Sysadmin_Cheatsheet
+Linux, Windows, Proxmox, and Git guides — recovery media, forensics, reverse-proxy/TLS notes.
 
 ---
 
@@ -50,7 +58,7 @@ Support helps with maintenance, documentation, and long-term improvements.
 
 ---
 
-<sub>Last updated: 2025-10-05</sub>
+<sub>Last updated: 2026-09-01</sub>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0A84FF" />

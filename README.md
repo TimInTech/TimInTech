@@ -6,6 +6,8 @@ Homelab, Linux automation and small self-hosted web apps — built hands-on, lar
 
 `Proxmox` · `LXC` · `Docker Compose` · `Linux / systemd` · `Bash` · `Python` · `TypeScript / Node.js` · `Kotlin` · `SQLite / PostgreSQL` · `MCP`
 
+Website: [timintech.de](https://timintech.de/) — tools for bike travel and outdoor tours
+
 ---
 
 ### What I work on

@@ -1,48 +1,29 @@
-<!-- README.md – TimInTech profile -->
+<p align="center"><img width="100%" src="assets/tim/profile.svg" alt="TimInTech — Linux tools, self-hosted services and maps for cycling."></p>
 
-## Tim · TimInTech
+<p align="center"><a href="https://timintech.de/">timintech.de</a> · <a href="https://github.com/TimInTech?tab=repositories">All repositories</a> · <a href="https://buymeacoffee.com/timintech">Buy me a coffee</a></p>
 
-I build Linux desktop tools, self-hosted services, web applications and Android projects, with a focus on practical automation, privacy and maintainable software. I work hands-on with AI coding agents such as Claude Code and Codex.
+## Selected repositories
 
-`Proxmox` · `LXC` · `Docker Compose` · `Linux / systemd` · `Bash` · `Python` · `TypeScript / Node.js` · `Kotlin` · `SQLite / PostgreSQL` · `MCP`
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/TimInTech/blitztext-linux"><img width="100%" src="assets/tim/blitztext.svg" alt="BlitzText Linux — Dictate locally with Whisper. Paste into the active window."></a></td>
+    <td width="50%"><a href="https://github.com/TimInTech/proxmox-manager"><img width="100%" src="assets/tim/proxmox.svg" alt="Proxmox Manager — Manage VMs, containers and snapshots from the terminal."></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/TimInTech/minecraft-server-Proxmox"><img width="100%" src="assets/tim/minecraft.svg" alt="Minecraft Server — Run Java or Bedrock servers with updates and backups."></a></td>
+    <td width="50%"><a href="https://github.com/TimInTech/ha-addon-unbound"><img width="100%" src="assets/tim/unbound.svg" alt="HA Add-on Unbound — Run a local DNS resolver with caching and DNSSEC."></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/TimInTech/Pi-hole-Unbound-PiAlert-Setup"><img width="100%" src="assets/tim/dns.svg" alt="Pi-hole + Unbound — Set up DNS filtering and a local recursive resolver."></a></td>
+    <td width="50%"><a href="https://github.com/TimInTech/pihole-maintenance-pro"><img width="100%" src="assets/tim/maintenance.svg" alt="Pi-hole Maintenance — Automate updates, backups and Pi-hole v6 health checks."></a></td>
+  </tr>
+  <tr>
+    <td colspan="2"><a href="https://github.com/TimInTech/Sysadmin_Cheatsheet"><img width="100%" src="assets/tim/sysadmin.svg" alt="Sysadmin Cheatsheet — Commands and recovery guides for Windows, Linux and networks."></a></td>
+  </tr>
+</table>
 
-Website: [timintech.de](https://timintech.de/)
+## Tools I use
 
----
+<img width="100%" src="assets/tim/stack.svg" alt="Linux, Bash, Python, TypeScript, Kotlin, Proxmox, Docker, SQLite, PostgreSQL and MCP">
 
-### What I work on
-
-- **Desktop & mobile apps** — Linux speech-to-text, AI-assisted writing, Android development and responsive web interfaces.
-- **Homelab** — Proxmox with VMs and LXC containers, Docker/Compose and Dokploy, reverse proxies, Pi-hole/Unbound DNS, systems wired together over SSH and APIs.
-- **Automation** — Bash/TUI and Python tooling for provisioning, updates, backups, health checks and maintenance.
-- **AI agents** — self-hosted Hermes Agent on local LLMs and OpenAI-compatible endpoints; MCP servers connecting agents to servers, GitHub and Home Assistant.
-- **Maps & GPS** — live tracking, GPX merging and visualization, KML flyovers and rendered tour videos (Cesium, ffmpeg, Telegram bot).
-- **Data** — data models, imports and cleanup of OpenStreetMap and municipal datasets behind small APIs.
-
----
-
-### Selected repositories
-
-| Repository | | Description |
-|---|---|---|
-| [minecraft-server-Proxmox](https://github.com/TimInTech/minecraft-server-Proxmox) | ![](https://img.shields.io/github/stars/TimInTech/minecraft-server-Proxmox?style=flat-square&label=%E2%98%85&color=555) | Java/Bedrock Minecraft servers on Proxmox VM/LXC and Debian — auto-update, backups, systemd units, checksum validation |
-| [proxmox-manager](https://github.com/TimInTech/proxmox-manager) | ![](https://img.shields.io/github/stars/TimInTech/proxmox-manager?style=flat-square&label=%E2%98%85&color=555) | Bash TUI for Proxmox VM/CT lifecycle, snapshots and SPICE console access · [featured on askomputer.pl](https://blog.askomputer.pl/proxmox-manager-timintech-co-to-jest-jak-dziala-instalacja-i-obsluga/) |
-| [Pi-hole-Unbound-PiAlert-Setup](https://github.com/TimInTech/Pi-hole-Unbound-PiAlert-Setup) | ![](https://img.shields.io/github/stars/TimInTech/Pi-hole-Unbound-PiAlert-Setup?style=flat-square&label=%E2%98%85&color=555) | One-command DNS stack: Pi-hole, Unbound and NetAlertX network monitoring |
-| [pihole-maintenance-pro](https://github.com/TimInTech/pihole-maintenance-pro) | ![](https://img.shields.io/github/stars/TimInTech/pihole-maintenance-pro?style=flat-square&label=%E2%98%85&color=555) | Automated Pi-hole v6 maintenance: updates, gravity refresh, backups, health checks |
-| [blitztext-linux](https://github.com/TimInTech/blitztext-linux) | ![](https://img.shields.io/github/stars/TimInTech/blitztext-linux?style=flat-square&label=%E2%98%85&color=555) | Standalone Python/PyQt6 voice assistant for Linux Wayland (KDE/GNOME): local Whisper, optional LLM rewriting, Compose editor, text-to-speech and auto-paste · [website](https://timintech.github.io/blitztextweb/) |
-| [ha-addon-unbound](https://github.com/TimInTech/ha-addon-unbound) | ![Stars](https://img.shields.io/github/stars/TimInTech/ha-addon-unbound?style=flat-square&label=%E2%98%85&color=555) | Home Assistant app for recursive, caching and DNSSEC-validating DNS resolution on amd64/aarch64 |
-| [Chrome-Audio-Record](https://github.com/TimInTech/Chrome-Audio-Record) | ![Stars](https://img.shields.io/github/stars/TimInTech/Chrome-Audio-Record?style=flat-square&label=%E2%98%85&color=555) | Linux browser audio recording with PipeWire/PulseAudio and ffmpeg |
-| [Pi-hole-v6.0---Comprehensive-Guide](https://github.com/TimInTech/Pi-hole-v6.0---Comprehensive-Guide) | ![Stars](https://img.shields.io/github/stars/TimInTech/Pi-hole-v6.0---Comprehensive-Guide?style=flat-square&label=%E2%98%85&color=555) | Pi-hole v6 installation, Docker configuration and troubleshooting guide |
-| [firehd10-suez-nethunter](https://github.com/TimInTech/firehd10-suez-nethunter) | ![Stars](https://img.shields.io/github/stars/TimInTech/firehd10-suez-nethunter?style=flat-square&label=%E2%98%85&color=555) | Device-specific documentation and automation for LineageOS and Kali NetHunter on the 2017 Fire HD 10 |
-| [Sysadmin_Cheatsheet](https://github.com/TimInTech/Sysadmin_Cheatsheet) | | Linux, Proxmox and Git notes from real troubleshooting |
-
-### Web projects
-
-| Project | Stack |
-|---|---|
-| [TrailPulse](https://tracker.timintech.de) — live GPS tracking | Android app, web frontend, Node.js/Express backend, sessions, upload tokens, photo galleries, maps |
-| [CampCharge](https://campcharge.timintech.de) — e-bike charging stations along routes | OpenStreetMap and municipal data, normalization and validation, route-based map view |
-
----
-
-<sub>[Buy me a coffee](https://buymeacoffee.com/timintech) · Last updated: 2026-12-03</sub>
+I use Claude Code and Codex for development. In my homelab, I connect Hermes Agent to Home Assistant and GitHub through MCP.
